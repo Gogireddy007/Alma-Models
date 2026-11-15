@@ -76,6 +76,10 @@ Each forecast was written and sha256-sealed before its target was published; tru
 | chronos_bolt_base | 36.62 | 24.38 | 8.5400 | yes |
 | st_persistence | 91.00 | 30.00 | 9.4738 | yes |
 
+- **week 2026-11-13 (thu origin)**: not published yet (sealed in `runs/deploy_daily/2026-11-15_0914`)
+
+- **week 2026-11-13 (fri origin)**: not published yet (sealed in `runs/deploy_daily/2026-11-15_0914`)
+
 ## power
 
 **delivery 2026-11-06 (24 h)** — actual 275.64 (sealed in `runs/deploy_2026_10_11`)
@@ -138,7 +142,22 @@ Each forecast was written and sha256-sealed before its target was published; tru
 | arx | 262.75 | 62.35 | 22.0952 | 1.00 of hours |
 | lear | 261.90 | 64.31 | 23.6644 | 0.83 of hours |
 
-- **delivery 2026-11-14 (24 h)**: not published yet (sealed in `runs/deploy_daily/2026-11-13_0913`)
+**delivery 2026-11-14 (24 h)** — actual 197.72 (sealed in `runs/deploy_daily/2026-11-13_0913`)
+
+| model | median | abs. error | QS | in 80% interval |
+|---|---|---|---|---|
+| wm_power_direct | 190.20 | 13.17 | 7.2099 | 1.00 of hours |
+| chronos2_cov | 189.70 | 12.59 | 7.2952 | 0.96 of hours |
+| chronos2 | 197.75 | 14.77 | 7.4337 | 1.00 of hours |
+| chronos_bolt_base | 201.06 | 13.42 | 7.4492 | 0.96 of hours |
+| wm_power ★ | 193.25 | 12.65 | 7.6366 | 1.00 of hours |
+| tirex | 183.64 | 16.50 | 7.8926 | 0.96 of hours |
+| wm_power_blend | 177.90 | 20.10 | 8.0706 | 0.96 of hours |
+| arx | 163.20 | 34.52 | 11.5825 | 0.79 of hours |
+| lear | 162.56 | 35.16 | 12.0931 | 0.62 of hours |
+| naive_epf | 259.83 | 62.11 | 23.6113 | 0.46 of hours |
+
+- **delivery 2026-11-16 (24 h)**: not published yet (sealed in `runs/deploy_daily/2026-11-15_0914`)
 
 ## oil
 
