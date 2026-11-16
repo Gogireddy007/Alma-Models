@@ -1,0 +1,47 @@
+{
+ "files": {
+  "data/gas/raw/DHHNGSP.csv": {
+   "bytes": 116489,
+   "downloaded_utc": "2026-11-16T09:14:45Z",
+   "group": "hh_fred",
+   "sha256": "7fc71f76d90130f07537a142e6bdc3c633b90ac03ea954f6438ed981026bac41",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DHHNGSP"
+  },
+  "data/gas/raw/ngshistory.xls": {
+   "bytes": 796160,
+   "downloaded_utc": "2026-11-16T09:14:40Z",
+   "group": "storage",
+   "sha256": "c028758e4208741424ffcad9d95bc6b27fed8a8fbd09688684014954f37b4245",
+   "url": "https://ir.eia.gov/ngs/ngshistory.xls"
+  },
+  "data/gas/raw/nw2_epg0_swo_r48_bcfw.htm": {
+   "bytes": 93849,
+   "downloaded_utc": "2026-11-16T09:14:44Z",
+   "group": "storage",
+   "sha256": "6e943318d95f777e51d5272bffd7ff5d711c3e27f49802d72c39b5a4d59eaa71",
+   "url": "https://www.eia.gov/dnav/ng/hist/nw2_epg0_swo_r48_bcfw.htm"
+  },
+  "data/gas/raw/rngc1d.htm": {
+   "bytes": 351385,
+   "downloaded_utc": "2026-11-16T09:14:47Z",
+   "group": "ng_c1",
+   "sha256": "cb8d094eb04ef6ca454c7caee0190e1e1b7050ac75dad0c9658300f676b18e18",
+   "url": "https://www.eia.gov/dnav/ng/hist/rngc1d.htm"
+  },
+  "data/gas/raw/rngc2d.htm": {
+   "bytes": 352426,
+   "downloaded_utc": "2026-11-16T09:14:49Z",
+   "group": "ng_c2",
+   "sha256": "3e21f81cb54dd8b7cb53045125ce9aecdf7ee22c7d949ac0bd3911cb74232b2e",
+   "url": "https://www.eia.gov/dnav/ng/hist/rngc2d.htm"
+  },
+  "data/gas/raw/rngwhhdd.htm": {
+   "bytes": 309168,
+   "downloaded_utc": "2026-11-16T09:14:46Z",
+   "group": "hh_eia",
+   "sha256": "85ae00e965270dbcda8978e8ac0c8c0bde77e78ef7b4c83f23f769c02ef55ce4",
+   "url": "https://www.eia.gov/dnav/ng/hist/rngwhhdd.htm"
+  }
+ },
+ "note": "entries new or changed vs the committed data/gas/manifest.json"
+}

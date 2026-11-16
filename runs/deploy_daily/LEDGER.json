@@ -408,5 +408,45 @@
    "best": "har_intra_dow",
    "best_qs": 0.16871763885925034
   }
+ },
+ {
+  "run": "2026-11-16_0913",
+  "audit": "58/58",
+  "oil": {
+   "n": 8,
+   "cand": "wm_sv",
+   "cand_qs": 0.013635072903866237,
+   "rank": 5,
+   "of": 9,
+   "best": "auto_ets",
+   "best_qs": 0.01310971447336515
+  },
+  "power": {
+   "n": 16,
+   "cand": "wm_power",
+   "cand_qs": 13.98731758526078,
+   "rank": 6,
+   "of": 13,
+   "best": "tirex",
+   "best_qs": 13.159742990820495
+  },
+  "gas": {
+   "n": 2,
+   "cand": "wm_gas_ens",
+   "cand_qs": 2.5477001068430116,
+   "rank": 2,
+   "of": 13,
+   "best": "wm_gas",
+   "best_qs": 2.3614881667384395
+  },
+  "crypto": {
+   "n": 15,
+   "cand": "wm_fin",
+   "cand_qs": 0.1896817635746317,
+   "rank": 12,
+   "of": 15,
+   "best": "har_intra_dow",
+   "best_qs": 0.1631087547744364
+  }
  }
 ]

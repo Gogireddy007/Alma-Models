@@ -157,7 +157,22 @@ Each forecast was written and sha256-sealed before its target was published; tru
 | lear | 162.56 | 35.16 | 12.0931 | 0.62 of hours |
 | naive_epf | 259.83 | 62.11 | 23.6113 | 0.46 of hours |
 
-- **delivery 2026-11-16 (24 h)**: not published yet (sealed in `runs/deploy_daily/2026-11-15_0914`)
+**delivery 2026-11-16 (24 h)** — actual 194.49 (sealed in `runs/deploy_daily/2026-11-15_0914`)
+
+| model | median | abs. error | QS | in 80% interval |
+|---|---|---|---|---|
+| wm_power_blend | 170.09 | 25.92 | 10.3030 | 0.75 of hours |
+| chronos_bolt_base | 166.45 | 28.04 | 10.8601 | 0.96 of hours |
+| wm_power_direct | 194.10 | 29.11 | 11.5230 | 1.00 of hours |
+| wm_power ★ | 193.42 | 27.29 | 11.6869 | 0.96 of hours |
+| tirex | 158.21 | 36.27 | 13.0882 | 0.83 of hours |
+| chronos2 | 156.76 | 37.73 | 13.3499 | 0.79 of hours |
+| arx | 155.45 | 39.03 | 14.7693 | 0.62 of hours |
+| chronos2_cov | 151.81 | 42.67 | 14.7970 | 0.79 of hours |
+| lear | 146.75 | 47.73 | 18.1555 | 0.29 of hours |
+| naive_epf | 345.64 | 151.15 | 67.0368 | 0.00 of hours |
+
+- **delivery 2026-11-17 (24 h)**: not published yet (sealed in `runs/deploy_daily/2026-11-16_0913`)
 
 ## oil
 

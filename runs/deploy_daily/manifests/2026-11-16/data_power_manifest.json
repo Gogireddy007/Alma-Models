@@ -1,0 +1,19 @@
+{
+ "files": {
+  "data/power/raw/price_de_lu/2026.json": {
+   "bytes": 536772,
+   "downloaded_utc": "2026-11-16T09:13:58Z",
+   "n_points": 30720,
+   "sha256": "2a858995aa17009e8d848c4fa9dded2bb36e5a66fd598250be80bc76b1bebaf0",
+   "url": "https://api.energy-charts.info/price?bzn=DE-LU&start=2026-01-01&end=2026-11-17"
+  },
+  "data/power/raw/public_power/2026.json": {
+   "bytes": 4534960,
+   "downloaded_utc": "2026-11-16T09:14:16Z",
+   "n_points": 30658,
+   "sha256": "1cb09db7bb09507f7d0f47f8db322106fa9cac7993fa9af0aa4076534a5c695f",
+   "url": "https://api.energy-charts.info/public_power?country=de&start=2026-01-01&end=2026-11-17"
+  }
+ },
+ "note": "entries new or changed vs the committed data/power/manifest.json"
+}
