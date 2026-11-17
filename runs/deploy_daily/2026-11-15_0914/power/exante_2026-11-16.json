@@ -1,0 +1,573 @@
+{
+ "project": "power",
+ "kind": "ex-ante (sealed before the auction)",
+ "delivery_day": "2026-11-16",
+ "auction_clears_utc": "2026-11-15 11:00:00+00:00",
+ "forecast_made_utc": "2026-11-15T09:33:40Z",
+ "last_price_day": "2026-11-15",
+ "last_fundamentals_day": "2026-11-14",
+ "prev_day_base_price": 139.69625,
+ "checkpoints": [
+  {
+   "file": "winning_models/power_wm_power/checkpoints/frz_phys_direct_s0.pt",
+   "sha256": "abc82742ae94b02f1fbc65312c19ec469acb51f0065b7d1d02402e6c12da8264",
+   "sha256sums_ok": true,
+   "forward_freeze_ok": true
+  },
+  {
+   "file": "winning_models/power_wm_power/checkpoints/frz_phys_direct_s1.pt",
+   "sha256": "f96cf84f210184ddaa440535484df18c623df2088e8b2089f6b04cbffc7d27fd",
+   "sha256sums_ok": true,
+   "forward_freeze_ok": true
+  },
+  {
+   "file": "winning_models/power_wm_power/checkpoints/frz_phys_direct_s2.pt",
+   "sha256": "f0b86f8ca693845fb485845405907493746af9a9d9e6b2077d731725eef15838",
+   "sha256sums_ok": true,
+   "forward_freeze_ok": true
+  },
+  {
+   "file": "winning_models/power_wm_power/checkpoints/frz_phys_none_s0.pt",
+   "sha256": "be295a716ed3204584077167fae530bf6e950a84022dc7457ac3509c0a4c8a4b",
+   "sha256sums_ok": true,
+   "forward_freeze_ok": true
+  },
+  {
+   "file": "winning_models/power_wm_power/checkpoints/frz_phys_none_s1.pt",
+   "sha256": "12bdf26936bb8483c58cb89f772fa212e52e0a4bf8e0d247ac445db31e26feec",
+   "sha256sums_ok": true,
+   "forward_freeze_ok": true
+  },
+  {
+   "file": "winning_models/power_wm_power/checkpoints/frz_phys_none_s2.pt",
+   "sha256": "3b751c979d2715df18da2663b7530d7acfe0c9ce002e83ca3d95a9e7158c6629",
+   "sha256sums_ok": true,
+   "forward_freeze_ok": true
+  },
+  {
+   "file": "runs/power/search/ckpt/frz_phys_direct_s0.pt",
+   "sha256": "abc82742ae94b02f1fbc65312c19ec469acb51f0065b7d1d02402e6c12da8264",
+   "loaded_copy_ok": true
+  },
+  {
+   "file": "runs/power/search/ckpt/frz_phys_direct_s1.pt",
+   "sha256": "f96cf84f210184ddaa440535484df18c623df2088e8b2089f6b04cbffc7d27fd",
+   "loaded_copy_ok": true
+  },
+  {
+   "file": "runs/power/search/ckpt/frz_phys_direct_s2.pt",
+   "sha256": "f0b86f8ca693845fb485845405907493746af9a9d9e6b2077d731725eef15838",
+   "loaded_copy_ok": true
+  },
+  {
+   "file": "runs/power/search/ckpt/frz_phys_none_s0.pt",
+   "sha256": "be295a716ed3204584077167fae530bf6e950a84022dc7457ac3509c0a4c8a4b",
+   "loaded_copy_ok": true
+  },
+  {
+   "file": "runs/power/search/ckpt/frz_phys_none_s1.pt",
+   "sha256": "12bdf26936bb8483c58cb89f772fa212e52e0a4bf8e0d247ac445db31e26feec",
+   "loaded_copy_ok": true
+  },
+  {
+   "file": "runs/power/search/ckpt/frz_phys_none_s2.pt",
+   "sha256": "3b751c979d2715df18da2663b7530d7acfe0c9ce002e83ca3d95a9e7158c6629",
+   "loaded_copy_ok": true
+  },
+  {
+   "file": "tools/power/wm_power.py",
+   "sha256": "c94372dab0cd3e405ea09949bcba1f9e7b8d2573949fa695aae76f240cfd776a",
+   "forward_freeze_ok": true
+  },
+  {
+   "file": "tools/power/wm_power_blend.py",
+   "sha256": "773b02ac6bc4fd21bc5cdbc91ddd7b9a8add52110033817650e97d4d596c64bd",
+   "forward_freeze_ok": true
+  },
+  {
+   "file": "tools/power/wm_data.py",
+   "sha256": "3e10d796909dac6eacb016a2f9fd247cde84694fb3b1ddd1ed732508e0008f31",
+   "forward_freeze_ok": true
+  },
+  {
+   "file": "tools/power/wm_models.py",
+   "sha256": "5c10714929b694c0a24e1ef04516764b898b75cf9c007fe3bd7ae70afe241c6f",
+   "forward_freeze_ok": true
+  },
+  {
+   "file": "tools/power/models.py",
+   "sha256": "387ca2e5047fe4b329ff5f78eaa5f900b97153239b8b42f562049ab8edb5246d",
+   "forward_freeze_ok": true
+  },
+  {
+   "file": "tools/power/data.py",
+   "sha256": "fa7770e777a8f5cfdd219801357606ad17f55ca478a988e64603369f89e184df",
+   "forward_freeze_ok": true
+  }
+ ],
+ "models": {
+  "wm_power": {
+   "base_median": 193.42410024007162,
+   "hourly_median": [
+    105.86,
+    91.18,
+    86.97,
+    86.83,
+    99.45,
+    123.96,
+    179.7,
+    242.92,
+    249.28,
+    212.5,
+    178.79,
+    162.47,
+    157.01,
+    164.16,
+    197.36,
+    250.28,
+    295.24,
+    317.84,
+    306.84,
+    290.48,
+    257.08,
+    224.23,
+    201.65,
+    160.12
+   ],
+   "peak_median_08_20": 231.8533706665039
+  },
+  "wm_power_direct": {
+   "base_median": 194.10046100616455,
+   "hourly_median": [
+    127.43,
+    107.4,
+    98.07,
+    95.71,
+    109.72,
+    139.52,
+    196.63,
+    250.22,
+    250.22,
+    209.85,
+    171.28,
+    151.01,
+    142.67,
+    147.32,
+    178.56,
+    235.76,
+    286.14,
+    311.09,
+    307.83,
+    298.0,
+    267.79,
+    230.37,
+    198.34,
+    147.49
+   ],
+   "peak_median_08_20": 224.1436513264974
+  },
+  "wm_power_blend": {
+   "base_median": 170.08826577455272,
+   "hourly_median": [
+    109.78,
+    101.08,
+    97.28,
+    96.28,
+    103.34,
+    118.16,
+    156.09,
+    202.52,
+    211.63,
+    184.66,
+    159.62,
+    146.25,
+    141.67,
+    149.91,
+    170.43,
+    212.25,
+    245.17,
+    259.8,
+    254.56,
+    239.48,
+    209.7,
+    186.43,
+    177.27,
+    148.75
+   ],
+   "peak_median_08_20": 197.95357098201364
+  },
+  "lear": {
+   "base_median": 146.7524313090338,
+   "hourly_median": [
+    113.69,
+    110.98,
+    107.59,
+    105.74,
+    107.23,
+    112.37,
+    132.49,
+    162.11,
+    173.98,
+    156.82,
+    140.46,
+    130.04,
+    126.33,
+    135.66,
+    143.5,
+    174.22,
+    195.11,
+    201.77,
+    202.28,
+    188.49,
+    162.32,
+    148.63,
+    152.9,
+    137.37
+   ],
+   "peak_median_08_20": 164.0537712975234
+  },
+  "arx": {
+   "base_median": 155.45146984494298,
+   "hourly_median": [
+    112.51,
+    110.76,
+    107.76,
+    106.03,
+    106.74,
+    112.32,
+    133.47,
+    185.83,
+    197.59,
+    162.41,
+    139.47,
+    125.68,
+    120.38,
+    127.39,
+    153.04,
+    189.79,
+    224.96,
+    245.32,
+    216.86,
+    206.27,
+    181.67,
+    160.7,
+    160.21,
+    143.65
+   ],
+   "peak_median_08_20": 175.763776535083
+  },
+  "naive_epf": {
+   "base_median": 345.63625,
+   "hourly_median": [
+    229.75,
+    226.56,
+    225.49,
+    223.27,
+    223.57,
+    231.49,
+    283.23,
+    373.93,
+    400.92,
+    373.52,
+    346.35,
+    323.11,
+    315.09,
+    320.98,
+    339.13,
+    392.37,
+    526.12,
+    644.18,
+    566.58,
+    476.28,
+    374.88,
+    323.03,
+    301.25,
+    254.21
+   ],
+   "peak_median_08_20": 418.7177083333333
+  },
+  "chronos2": {
+   "base_median": 156.7601048151652,
+   "hourly_median": [
+    114.62,
+    112.05,
+    110.0,
+    107.27,
+    107.66,
+    118.21,
+    156.93,
+    193.11,
+    189.39,
+    157.34,
+    125.69,
+    109.13,
+    107.23,
+    117.91,
+    137.76,
+    171.03,
+    219.36,
+    238.63,
+    237.9,
+    223.14,
+    200.59,
+    181.77,
+    170.61,
+    154.91
+   ],
+   "peak_median_08_20": 169.54288228352866
+  },
+  "chronos2_cov": {
+   "base_median": 151.8107884724935,
+   "hourly_median": [
+    117.67,
+    114.18,
+    111.27,
+    108.26,
+    108.96,
+    120.62,
+    154.55,
+    185.28,
+    182.49,
+    154.78,
+    128.42,
+    114.72,
+    112.91,
+    121.28,
+    139.88,
+    166.09,
+    198.96,
+    214.82,
+    217.56,
+    207.48,
+    186.15,
+    171.34,
+    161.44,
+    144.35
+   ],
+   "peak_median_08_20": 163.2823111216227
+  },
+  "chronos_bolt_base": {
+   "base_median": 166.44861698150635,
+   "hourly_median": [
+    107.52,
+    107.18,
+    106.72,
+    107.69,
+    110.33,
+    119.59,
+    151.85,
+    191.52,
+    203.42,
+    183.01,
+    164.28,
+    152.38,
+    148.58,
+    153.11,
+    163.47,
+    189.69,
+    218.83,
+    243.15,
+    240.63,
+    226.35,
+    203.07,
+    181.25,
+    168.69,
+    152.43
+   ],
+   "peak_median_08_20": 190.57540639241537
+  },
+  "tirex": {
+   "base_median": 158.21423117319742,
+   "hourly_median": [
+    109.21,
+    102.76,
+    98.52,
+    97.43,
+    100.38,
+    112.82,
+    149.57,
+    189.16,
+    195.81,
+    166.17,
+    139.2,
+    129.43,
+    128.93,
+    136.62,
+    159.35,
+    187.38,
+    217.61,
+    237.95,
+    229.0,
+    217.2,
+    197.6,
+    178.6,
+    164.42,
+    152.02
+   ],
+   "peak_median_08_20": 178.71921030680338
+  }
+ },
+ "preds_file": "runs/deploy_daily/2026-11-15_0914/power/preds/exante_2026-11-16.npz",
+ "preds_sha256": "1b2bd493b833af22407fa9355b1e7ba7cc7584d6d1ca7a69f740aa6f60f838ed",
+ "data_hourly_csv_sha256": "56943fefdba94e65933f4741505e1cf0ec29b07900532980eb44f8288e93f2fd",
+ "param_watch": [
+  {
+   "module": "PhysWM#0",
+   "sha_load": "015745b497f42f035f563cd22c608060268e5d3fd49787eeac439c3a41ca83a5",
+   "sha_end": "015745b497f42f035f563cd22c608060268e5d3fd49787eeac439c3a41ca83a5",
+   "unchanged": true
+  },
+  {
+   "module": "PhysWM#1",
+   "sha_load": "1532776700502218af870b9cc039eef66ed848c59386af87c5164923b7676744",
+   "sha_end": "1532776700502218af870b9cc039eef66ed848c59386af87c5164923b7676744",
+   "unchanged": true
+  },
+  {
+   "module": "PhysWM#2",
+   "sha_load": "6222dcb253d8f3b9112ca43e9d7e667ca747f8fdd34f6d9fedf2aa156472a492",
+   "sha_end": "6222dcb253d8f3b9112ca43e9d7e667ca747f8fdd34f6d9fedf2aa156472a492",
+   "unchanged": true
+  },
+  {
+   "module": "PhysWM#3",
+   "sha_load": "1247930a6b9cfa2fb1e9160e17df2ccb407b30cd76d6119a12f7200f33a4e34c",
+   "sha_end": "1247930a6b9cfa2fb1e9160e17df2ccb407b30cd76d6119a12f7200f33a4e34c",
+   "unchanged": true
+  },
+  {
+   "module": "PhysWM#4",
+   "sha_load": "8627cf4be766cfb25f04e2836fba7301f00c4ce9dc9412c27f0d22478700d81f",
+   "sha_end": "8627cf4be766cfb25f04e2836fba7301f00c4ce9dc9412c27f0d22478700d81f",
+   "unchanged": true
+  },
+  {
+   "module": "PhysWM#5",
+   "sha_load": "b230efaed31608dad1d0992b526b317a4367a134a6ab55faac4e24d468f2846a",
+   "sha_end": "b230efaed31608dad1d0992b526b317a4367a134a6ab55faac4e24d468f2846a",
+   "unchanged": true
+  },
+  {
+   "module": "PhysWM#6",
+   "sha_load": "015745b497f42f035f563cd22c608060268e5d3fd49787eeac439c3a41ca83a5",
+   "sha_end": "015745b497f42f035f563cd22c608060268e5d3fd49787eeac439c3a41ca83a5",
+   "unchanged": true
+  },
+  {
+   "module": "PhysWM#7",
+   "sha_load": "1532776700502218af870b9cc039eef66ed848c59386af87c5164923b7676744",
+   "sha_end": "1532776700502218af870b9cc039eef66ed848c59386af87c5164923b7676744",
+   "unchanged": true
+  },
+  {
+   "module": "PhysWM#8",
+   "sha_load": "6222dcb253d8f3b9112ca43e9d7e667ca747f8fdd34f6d9fedf2aa156472a492",
+   "sha_end": "6222dcb253d8f3b9112ca43e9d7e667ca747f8fdd34f6d9fedf2aa156472a492",
+   "unchanged": true
+  },
+  {
+   "module": "TiRexZero#9",
+   "sha_load": "f5b5b32092ec6a50fcefc8f76d871a27b6538a4c6f34b65de6dd57c07c4bd85d",
+   "sha_end": "f5b5b32092ec6a50fcefc8f76d871a27b6538a4c6f34b65de6dd57c07c4bd85d",
+   "unchanged": true
+  }
+ ],
+ "checkpoints_after": [
+  {
+   "file": "winning_models/power_wm_power/checkpoints/frz_phys_direct_s0.pt",
+   "sha256": "abc82742ae94b02f1fbc65312c19ec469acb51f0065b7d1d02402e6c12da8264",
+   "sha256sums_ok": true,
+   "forward_freeze_ok": true
+  },
+  {
+   "file": "winning_models/power_wm_power/checkpoints/frz_phys_direct_s1.pt",
+   "sha256": "f96cf84f210184ddaa440535484df18c623df2088e8b2089f6b04cbffc7d27fd",
+   "sha256sums_ok": true,
+   "forward_freeze_ok": true
+  },
+  {
+   "file": "winning_models/power_wm_power/checkpoints/frz_phys_direct_s2.pt",
+   "sha256": "f0b86f8ca693845fb485845405907493746af9a9d9e6b2077d731725eef15838",
+   "sha256sums_ok": true,
+   "forward_freeze_ok": true
+  },
+  {
+   "file": "winning_models/power_wm_power/checkpoints/frz_phys_none_s0.pt",
+   "sha256": "be295a716ed3204584077167fae530bf6e950a84022dc7457ac3509c0a4c8a4b",
+   "sha256sums_ok": true,
+   "forward_freeze_ok": true
+  },
+  {
+   "file": "winning_models/power_wm_power/checkpoints/frz_phys_none_s1.pt",
+   "sha256": "12bdf26936bb8483c58cb89f772fa212e52e0a4bf8e0d247ac445db31e26feec",
+   "sha256sums_ok": true,
+   "forward_freeze_ok": true
+  },
+  {
+   "file": "winning_models/power_wm_power/checkpoints/frz_phys_none_s2.pt",
+   "sha256": "3b751c979d2715df18da2663b7530d7acfe0c9ce002e83ca3d95a9e7158c6629",
+   "sha256sums_ok": true,
+   "forward_freeze_ok": true
+  },
+  {
+   "file": "runs/power/search/ckpt/frz_phys_direct_s0.pt",
+   "sha256": "abc82742ae94b02f1fbc65312c19ec469acb51f0065b7d1d02402e6c12da8264",
+   "loaded_copy_ok": true
+  },
+  {
+   "file": "runs/power/search/ckpt/frz_phys_direct_s1.pt",
+   "sha256": "f96cf84f210184ddaa440535484df18c623df2088e8b2089f6b04cbffc7d27fd",
+   "loaded_copy_ok": true
+  },
+  {
+   "file": "runs/power/search/ckpt/frz_phys_direct_s2.pt",
+   "sha256": "f0b86f8ca693845fb485845405907493746af9a9d9e6b2077d731725eef15838",
+   "loaded_copy_ok": true
+  },
+  {
+   "file": "runs/power/search/ckpt/frz_phys_none_s0.pt",
+   "sha256": "be295a716ed3204584077167fae530bf6e950a84022dc7457ac3509c0a4c8a4b",
+   "loaded_copy_ok": true
+  },
+  {
+   "file": "runs/power/search/ckpt/frz_phys_none_s1.pt",
+   "sha256": "12bdf26936bb8483c58cb89f772fa212e52e0a4bf8e0d247ac445db31e26feec",
+   "loaded_copy_ok": true
+  },
+  {
+   "file": "runs/power/search/ckpt/frz_phys_none_s2.pt",
+   "sha256": "3b751c979d2715df18da2663b7530d7acfe0c9ce002e83ca3d95a9e7158c6629",
+   "loaded_copy_ok": true
+  },
+  {
+   "file": "tools/power/wm_power.py",
+   "sha256": "c94372dab0cd3e405ea09949bcba1f9e7b8d2573949fa695aae76f240cfd776a",
+   "forward_freeze_ok": true
+  },
+  {
+   "file": "tools/power/wm_power_blend.py",
+   "sha256": "773b02ac6bc4fd21bc5cdbc91ddd7b9a8add52110033817650e97d4d596c64bd",
+   "forward_freeze_ok": true
+  },
+  {
+   "file": "tools/power/wm_data.py",
+   "sha256": "3e10d796909dac6eacb016a2f9fd247cde84694fb3b1ddd1ed732508e0008f31",
+   "forward_freeze_ok": true
+  },
+  {
+   "file": "tools/power/wm_models.py",
+   "sha256": "5c10714929b694c0a24e1ef04516764b898b75cf9c007fe3bd7ae70afe241c6f",
+   "forward_freeze_ok": true
+  },
+  {
+   "file": "tools/power/models.py",
+   "sha256": "387ca2e5047fe4b329ff5f78eaa5f900b97153239b8b42f562049ab8edb5246d",
+   "forward_freeze_ok": true
+  },
+  {
+   "file": "tools/power/data.py",
+   "sha256": "fa7770e777a8f5cfdd219801357606ad17f55ca478a988e64603369f89e184df",
+   "forward_freeze_ok": true
+  }
+ ]
+}
